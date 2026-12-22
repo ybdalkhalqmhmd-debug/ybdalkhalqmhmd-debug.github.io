@@ -1,0 +1,271 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Youssef Abdelkhalek Mohamed — Data Analyst Portfolio. Specializing in Power BI, SQL, and Excel.">
+    <title>Youssef Abdelkhalek Mohamed | Data Analyst Portfolio</title>
+    <link rel="stylesheet" href="css/style.css?v=32">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script>(function(){var key='portfolio-theme-v2';var saved=null;try{saved=localStorage.getItem(key);}catch(error){saved=null;}document.documentElement.setAttribute('data-theme',saved||'dark');})();</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<canvas id="webgl-bg" aria-hidden="true"></canvas>
+<header class="navbar" id="navbar">
+    <div class="bg-shapes" aria-hidden="true">
+        <div class="bg-blob blob-1"></div>
+        <div class="bg-blob blob-2"></div>
+        <div class="bg-blob blob-3"></div>
+    </div>
+    <div class="nav-inner">
+        <a href="index.html" class="nav-logo" aria-label="Home"><span class="nav-name-full">Youssef Abdelkhalek Mohamed</span></a>
+        <ul class="nav-list"><li><a href="#about" class="nav-link">About</a></li><li><a href="#skills" class="nav-link">Skills</a></li><li><a href="#projects" class="nav-link">Projects</a></li><li><a href="#contact" class="nav-link">Contact</a></li></ul>
+        <div class="nav-actions"><button id="theme-toggle" class="btn-theme" aria-label="Switch to light mode" aria-pressed="false"><svg class="sun-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke="currentColor" stroke-width="2"/></svg><svg class="moon-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/></svg></button><button class="nav-toggle" id="nav-toggle" aria-label="Open mobile menu" aria-expanded="false"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></button></div>
+    </div>
+</header>
+<main id="main">
+    <section class="hero container">
+        <div class="hero-stage">
+            <div class="hero-data left reveal"><p class="mono-label">Data Analyst</p><h1>Turning <span class="bold">Complex Data</span> Into Clarity</h1></div>
+            <div class="portrait-container reveal"><div class="portrait-frame"><img src="assets/profile.jpg" id="hero-portrait" alt="Youssef Abdelkhalek Mohamed"><div class="portrait-vignette"></div></div></div>
+            <div class="hero-data right reveal"><p class="hero-name">Youssef Abdelkhalek Mohamed</p><p class="hero-subtitle">Based in Alexandria, Egypt</p><p class="hero-intro">I specialize in Power BI dashboards, SQL logic, and strategic data storytelling.</p><div class="hero-actions"><a href="#projects" class="btn btn-primary">View Projects</a><a href="assets/Youssef_Abdelkhalek_CV.pdf" class="btn btn-outline" download>CV</a></div></div>
+        </div>
+    </section>
+    <section class="about section container" id="about"><div class="section-header reveal"><h2 class="section-title">About <span class="bold">Me</span></h2></div><div class="about-content grid reveal"><div class="about-text"><p>I am a results-oriented Data Analyst currently in my 4th year at the <strong>Faculty of Arts, Tanta University</strong>.</p><p>With a strong foundation in statistical analysis and data visualization, I bridge the gap between raw numbers and strategic growth.</p></div></div></section>
+    <section class="skills section container" id="skills"><div class="section-header reveal"><h2 class="section-title">Key <span class="bold">Skills</span></h2></div><div class="skills-container grid">
+        <a class="skill-card reveal" href="index.html?skill=powerbi#projects" data-skill-link="powerbi"><div class="skill-icon"><img src="assets/icons/power-bi.svg" alt="Microsoft Power BI" width="44" height="44"></div><h3>Power BI</h3><p>Dashboard design, DAX formulas, and data storytelling.</p><span class="skill-link-label">View related projects &rarr;</span></a>
+        <a class="skill-card reveal" href="index.html?skill=sql#projects" data-skill-link="sql"><div class="skill-icon"><img src="assets/icons/sql.svg" alt="SQL" width="44" height="44"></div><h3>SQL</h3><p>Query logic, window functions, CTEs, and relational analysis.</p><span class="skill-link-label">View related projects &rarr;</span></a>
+        <a class="skill-card reveal" href="index.html?skill=excel#projects" data-skill-link="excel"><div class="skill-icon"><img src="assets/icons/excel.svg" alt="Microsoft Excel" width="44" height="44"></div><h3>Excel</h3><p>Formula analysis, pivot-ready summaries, and workbook logic.</p><span class="skill-link-label">View related projects &rarr;</span></a>
+        <a class="skill-card reveal" href="index.html?skill=data-modeling#projects" data-skill-link="data-modeling"><div class="skill-icon"><img src="assets/icons/data-modeling.svg" alt="Data Modeling" width="44" height="44"></div><h3>Data Modeling</h3><p>Entity relationship diagrams and relational architecture.</p><span class="skill-link-label">View related projects &rarr;</span></a>
+    </div></section>
+    <section class="projects section container" id="projects" style="scroll-margin-top: 100px;">
+        <div class="section-header reveal"><h2 class="section-title" id="projects-title">Selected <span class="bold">Projects</span></h2><p id="project-filter-status" class="project-filter-status" aria-live="polite"></p></div>
+        <div class="filter-container reveal" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all">All (10)</button>
+            <button class="filter-btn" data-filter="powerbi">Power BI (5)</button>
+            <button class="filter-btn" data-filter="excel">Excel (3)</button>
+            <button class="filter-btn" data-filter="sql">SQL (1)</button>
+            <button class="filter-btn" data-filter="data-modeling">Data Modeling (1)</button>
+        </div>
+        <div class="projects-grid">
+            <!-- 01 FEATURED -->
+            <article class="project-card reveal" data-category="powerbi" data-skills="powerbi">
+                <div class="project-thumb">
+                    <img src="assets/project-images/banque-misr-main.png" alt="Banque Misr dashboard" loading="lazy">
+                    <span class="corner-badge tool">POWER BI</span>
+                    <span class="corner-badge index">01</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">FEATURED CASE STUDY</span>
+                    <h3>Banking Transaction Analysis</h3>
+                    <p>Comprehensive analysis of banking operations, loan distributions, and customer transaction trends using Power BI.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>74.36M</strong> Amount</div>
+                        <div class="kpi-chip"><strong>8.3%</strong> Default</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/banque-misr.html" class="btn btn-outline btn-sm">Explore Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 02 -->
+            <article class="project-card reveal" data-category="powerbi" data-skills="powerbi">
+                <div class="project-thumb">
+                    <img src="assets/project-images/beauty-supply-chain-main.png" alt="Beauty Supply Chain dashboard" loading="lazy">
+                    <span class="corner-badge tool">POWER BI</span>
+                    <span class="corner-badge index">02</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">Power BI</span>
+                    <h3>Beauty Supply Chain Insights</h3>
+                    <p>End-to-end supply chain visibility tracking revenue, lead times, and carrier performance metrics.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>715.36K</strong> Rev</div>
+                        <div class="kpi-chip"><strong>56K</strong> Sold</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/beauty-supply-chain.html" class="btn btn-outline btn-sm">View Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 03 -->
+            <article class="project-card reveal" data-category="powerbi" data-skills="powerbi">
+                <div class="project-thumb">
+                    <img src="assets/project-images/shipment-performance-main.png" alt="Shipment Performance dashboard" loading="lazy">
+                    <span class="corner-badge tool">POWER BI</span>
+                    <span class="corner-badge index">03</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">Power BI</span>
+                    <h3>Shipment Performance Dashboard</h3>
+                    <p>Monitoring logistics efficiency with focus on on-time delivery rates and volume distributions.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>79.7%</strong> On-Time</div>
+                        <div class="kpi-chip"><strong>1K</strong> Shipments</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/shipment-performance.html" class="btn btn-outline btn-sm">View Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 04 -->
+            <article class="project-card reveal" data-category="powerbi" data-skills="powerbi">
+                <div class="project-thumb">
+                    <img src="assets/project-images/school-dashboard-main.png" alt="Student Performance dashboard" loading="lazy">
+                    <span class="corner-badge tool">POWER BI</span>
+                    <span class="corner-badge index">04</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">Power BI</span>
+                    <h3>Student Performance Dashboard</h3>
+                    <p>Visualizing academic scores against demographic factors and test preparation completion.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>1K</strong> Students</div>
+                        <div class="kpi-chip"><strong>67.77</strong> Avg</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/school-dashboard.html" class="btn btn-outline btn-sm">View Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 05 -->
+            <article class="project-card reveal" data-category="powerbi" data-skills="powerbi">
+                <div class="project-thumb">
+                    <img src="assets/previews/real-estate-preview.svg" alt="Real Estate dashboard preview" loading="lazy">
+                    <span class="corner-badge tool">POWER BI</span>
+                    <span class="corner-badge index">05</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">Power BI</span>
+                    <h3>Real Estate Portfolio Analysis</h3>
+                    <p>Tracking portfolio-wide real estate metrics across multiple compounds and payment types in a 35-dashboard Power BI suite.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>35</strong> Dashboards</div>
+                        <div class="kpi-chip"><strong>Collection</strong> & DAX</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/final-powerbi-project.html" class="btn btn-outline btn-sm">View Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 06 -->
+            <article class="project-card reveal" data-category="excel" data-skills="excel">
+                <div class="project-thumb">
+                    <img src="assets/previews/call-center-preview.svg" alt="Call Center preview" loading="lazy">
+                    <span class="corner-badge tool">EXCEL</span>
+                    <span class="corner-badge index">06</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">Excel</span>
+                    <h3>Call Center Performance Analysis</h3>
+                    <p>Pivot-ready call activity and revenue analysis using advanced Excel formula logic.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>1,000</strong> Calls</div>
+                        <div class="kpi-chip"><strong>$96,623</strong> Sales</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/call-center-excel.html" class="btn btn-outline btn-sm">View Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 07 -->
+            <article class="project-card reveal" data-category="excel" data-skills="excel">
+                <div class="project-thumb">
+                    <img src="assets/previews/ecommerce-preview.svg" alt="E-Commerce preview" loading="lazy">
+                    <span class="corner-badge tool">EXCEL</span>
+                    <span class="corner-badge index">07</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">Excel</span>
+                    <h3>E-Commerce Sales Orders Analysis</h3>
+                    <p>Calculated-column analysis for order-line reporting and category sales distribution.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>9,994</strong> Lines</div>
+                        <div class="kpi-chip"><strong>$11.13M</strong> Sales</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/ecommerce-excel.html" class="btn btn-outline btn-sm">View Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 08 -->
+            <article class="project-card reveal" data-category="excel" data-skills="excel">
+                <div class="project-thumb">
+                    <img src="assets/previews/hr-excel-preview.svg" alt="HR Excel preview" loading="lazy">
+                    <span class="corner-badge tool">EXCEL</span>
+                    <span class="corner-badge index">08</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">Excel</span>
+                    <h3>Employees HR Data Analysis</h3>
+                    <p>Privacy-safe formula and lookup exercises tracking employee eligibility and performance.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>689</strong> Records</div>
+                        <div class="kpi-chip"><strong>5</strong> HR Flags</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/hr-excel.html" class="btn btn-outline btn-sm">View Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 09 -->
+            <article class="project-card reveal" data-category="sql" data-skills="sql">
+                <div class="project-thumb">
+                    <img src="assets/previews/sql-queries-preview.svg" alt="SQL preview" loading="lazy">
+                    <span class="corner-badge tool">SQL</span>
+                    <span class="corner-badge index">09</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">SQL</span>
+                    <h3>SQL Queries &amp; Database Logic</h3>
+                    <p>Complex query sets demonstrating Window functions, CTEs, and relational joins.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>6</strong> Task Sets</div>
+                        <div class="kpi-chip"><strong>Window</strong> Funcs</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/sql-tasks.html" class="btn btn-outline btn-sm">View Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 10 -->
+            <article class="project-card reveal" data-category="data-modeling" data-skills="data-modeling">
+                <div class="project-thumb">
+                    <img src="assets/project-images/airline-erd.png" alt="Airline ERD" loading="lazy">
+                    <span class="corner-badge tool">ERD</span>
+                    <span class="corner-badge index">10</span>
+                </div>
+                <div class="project-body">
+                    <span class="project-tag">Data Modeling</span>
+                    <h3>ERD &amp; Data Architectures</h3>
+                    <p>Relational modeling and normalization (3NF) for complex hospital, airline, and company systems.</p>
+                    <div class="kpi-row">
+                        <div class="kpi-chip"><strong>3</strong> ERDs</div>
+                        <div class="kpi-chip"><strong>Star</strong> Schema</div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="projects/erds.html" class="btn btn-outline btn-sm">View Case Study &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="contact section container" id="contact"><div class="section-header reveal"><h2 class="section-title">Get In <span class="bold">Touch</span></h2></div><div class="contact-grid reveal"><a href="https://wa.me/201016898204" class="btn btn-primary" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="tel:+201276552083" class="btn btn-outline">Call Me</a><a href="mailto:ybdalkhalqmhmd@gmail.com" class="btn btn-outline">Email Me</a><a href="https://www.linkedin.com/in/youssef-abdelkhalek-mohamed-9a460b2a0/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></section>
+</main>
+<footer class="footer container"><a href="index.html" class="footer-logo"><span class="nav-name-full">Youssef Abdelkhalek Mohamed</span></a><p>&copy; 2026 Youssef Abdelkhalek Mohamed. All rights reserved.</p></footer>
+<div class="scroll-progress"><div class="scroll-progress-fill"></div></div>
+<script src="js/webgl.js?v=32"></script><script src="js/main.js?v=32"></script>
+</body>
+</html>
+
+

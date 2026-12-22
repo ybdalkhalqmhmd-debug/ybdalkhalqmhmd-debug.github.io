@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SQL Query Development &amp; Business Logic &mdash; Window Functions, CTEs, and Views by Youssef Abdelkhalek Mohamed.">
+    <title>SQL Mastery &amp; Database Queries | Youssef Abdelkhalek Mohamed</title>
+    <link rel="stylesheet" href="../css/style.css?v=35"><link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111111'/%3E%3Cpath d='M10 10h12v12H10z' fill='%23F2F2F0'/%3E%3Ccircle cx='16' cy='8' r='2' fill='%23F2F2F0'/%3E%3C/svg%3E">
+    <script>
+        (function () {
+            var key = 'portfolio-theme-v2';
+            var saved = null;
+            try { saved = localStorage.getItem(key); } catch (error) { saved = null; }
+            var theme = saved || 'dark';
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+<style>.project-page { padding-top: calc(80px + 32px); } .section { scroll-margin-top: 96px; }</style></head>
+<body>
+    <canvas id="webgl-bg" aria-hidden="true"></canvas>
+
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-logo" aria-label="Home"><span class="nav-name-full">Youssef Abdelkhalek Mohamed</span></a>
+            <ul class="nav-list">
+                <li><a href="../index.html#projects" class="nav-link">&larr; Back to Projects</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-theme" aria-label="Toggle dark/light mode" aria-pressed="false">
+                    <svg class="sun-icon" viewBox="0 0 24 24" style="display: none;"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Open mobile menu" aria-expanded="false">
+                    <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+        <button class="nav-close" id="nav-close" aria-label="Close mobile menu">
+            <span class="nav-close-bar"></span><span class="nav-close-bar"></span>
+        </button>
+        <a href="../index.html#projects" class="nav-link">&larr; Back to Projects</a>
+    </div>
+
+    <main id="main" class="project-page"><div class="detail-sections" style="padding-top: 2rem;"></div>
+        <section class="detail-hero section">
+            <div class="detail-hero-inner">
+                <div class="detail-content">
+                    <span class="detail-badge reveal">SQL &middot; PostgreSQL / MySQL &middot; Window Functions &middot; CTEs &amp; Views &middot; Interactive demo</span>
+                    <h1 class="reveal">SQL Query Development &amp; Business Logic</h1>
+                    <p class="reveal">
+                        A comprehensive portfolio of SQL implementations solving complex data transformation and business intelligence challenges across 6 production-grade task assignments.
+                    </p>
+                    <div class="detail-actions reveal">
+                        <a href="../index.html#projects" class="btn btn-outline btn-sm">&larr; Back to all projects</a>
+                    </div>
+                </div>
+                <div class="detail-photo reveal">
+                    <img src="../assets/project-images/company-erd.png" alt="SQL tasks preview" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <div class="detail-sections">
+            <section class="detail-section reveal">
+                <h3>Key Competencies Demonstrated</h3>
+                <div class="code-block">
+<pre><code>-- Ranking customer orders using DENSE_RANK
+SELECT
+    CustomerID,
+    OrderID,
+    OrderDate,
+    Freight,
+    DENSE_RANK() OVER (PARTITION BY CustomerID ORDER BY Freight DESC) as FreightRank
+FROM Orders;</code></pre>
+                </div>
+                <div class="code-block">
+<pre><code>WITH DeptSalarySummary AS (
+    SELECT
+        DepartmentID,
+        AVG(Salary) as AvgSalary,
+        COUNT(EmployeeID) as EmployeeCount
+    FROM Employees
+    GROUP BY DepartmentID
+)
+SELECT d.DepartmentName, s.AvgSalary, s.EmployeeCount
+FROM Departments d
+JOIN DeptSalarySummary s ON d.DepartmentID = s.DepartmentID
+WHERE s.EmployeeCount > 5;</code></pre>
+                </div>
+                <div class="code-block">
+<pre><code>CREATE OR REPLACE VIEW v_customer_revenue_summary AS
+SELECT
+    c.CustomerID,
+    c.CustomerName,
+    COUNT(o.OrderID) as TotalOrders,
+    SUM(od.Quantity * od.UnitPrice) as TotalSpend
+FROM Customers c
+JOIN Orders o ON c.CustomerID = o.CustomerID
+JOIN OrderDetails od ON o.OrderID = od.OrderID
+GROUP BY c.CustomerID, c.CustomerName;</code></pre>
+                </div>
+            </section>
+
+            <section class="detail-section reveal">
+                <h3>Task Suite Coverage</h3>
+                <ul>
+                    <li><strong>Task 1:</strong> Data Filtering, Pattern Matching (LIKE), and Sorting.</li>
+                    <li><strong>Task 2:</strong> Aggregation pipelines, <code>GROUP BY</code>, and multi-condition <code>HAVING</code> filters.</li>
+                    <li><strong>Task 3:</strong> Multi-table relational joins (Inner, Left, Full Outer) and Union operations.</li>
+                    <li><strong>Task 4:</strong> Correlated subqueries and CTE hierarchical queries.</li>
+                    <li><strong>Task 5:</strong> Advanced windowing (<code>ROW_NUMBER()</code>, <code>RANK()</code>, <code>DENSE_RANK()</code>).</li>
+                    <li><strong>Task 6:</strong> Database abstraction layer design via stored SQL Views.</li>
+                </ul>
+            </section>
+
+            <section class="detail-section reveal">
+                <h3>Simulated Query Runner</h3>
+                <p class="sr-only">Portfolio simulation only Ã¢â‚¬â€ no real database connection is used.</p>
+                <div class="sql-runner">
+                    <div class="sql-toolbar" role="toolbar" aria-label="SQL runner controls">
+                        <button type="button" class="btn btn-outline btn-sm" id="sql-run-query" title="Run simulated query">Run Query</button>
+                        <button type="button" class="btn btn-outline btn-sm" id="sql-copy-query" title="Copy SQL to clipboard">Copy SQL</button>
+                        <input type="search" id="sql-search" class="dashboard-search" placeholder="Search result rows" aria-label="Search result rows">
+                        <span id="sql-row-count" class="table-meta">0 rows</span>
+                    </div>
+                    <div class="sql-editor-wrap">
+                        <textarea id="sql-query-editor" class="sql-editor" spellcheck="false" aria-label="SQL query editor" rows="8">-- Select a task SQL query and press Run Query to see its simulated result set.</textarea>
+                    <div class="sql-task-tabs" style="margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.4rem;">
+                        <button type="button" class="btn btn-outline btn-sm sql-task-tab" data-index="0">Task 1</button>
+                        <button type="button" class="btn btn-outline btn-sm sql-task-tab" data-index="1">Task 2</button>
+                        <button type="button" class="btn btn-outline btn-sm sql-task-tab" data-index="2">Task 3</button>
+                        <button type="button" class="btn btn-outline btn-sm sql-task-tab" data-index="4">Task 5</button>
+                        <button type="button" class="btn btn-outline btn-sm sql-task-tab" data-index="5">Task 6</button>
+                        <button type="button" class="btn btn-outline btn-sm sql-task-tab" data-index="3">Task 4</button>
+                    </div>
+                    </div>
+                    <div class="sql-result-wrap" role="region" aria-label="Query result table">
+                        <table class="data-table" id="sql-result-table">
+                            <thead><tr><th>Result</th></tr></thead>
+                            <tbody><tr><td>Run a query above to view simulated results.</td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <nav class="project-nav" aria-label="Project navigation">
+            <a href="hr-excel.html" class="btn btn-outline btn-sm">&larr; Previous project</a>
+            <a href="erds.html" class="btn btn-outline btn-sm">Next project &rarr;</a>
+        </nav>
+    </main>
+
+    <footer class="footer">
+        <div class="container grid">
+            <div class="footer-info">
+                <a href="../index.html" class="footer-logo"><span class="nav-name-full">Youssef Abdelkhalek Mohamed</span></a>
+                <p>Building data-driven futures.</p>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 Youssef Abdelkhalek Mohamed. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-progress"><div class="scroll-progress-fill"></div></div>
+
+    <script src="../js/webgl.js?v=35"></script><script src="../js/main.js?v=35"></script>
+<script>
+(function(){
+var queries=[{title:'Task 1 - Filter and sort orders',cols:['Customer','Order','Freight'],rows:[['C-104','O-9912','$842'],['C-088','O-9820','$613'],['C-219','O-9741','$486']]},{title:'Task 2 - Department salary summary',cols:['Department','Avg salary','Employees'],rows:[['Operations','$42,800','18'],['Sales','$39,250','12'],['Finance','$51,900','8']]},{title:'Task 3 - Relational joins',cols:['Customer','Order','Quantity'],rows:[['A. Hassan','O-9912','12'],['M. Adel','O-9820','8'],['S. Samir','O-9741','23']]},{title:'Task 4 - Correlated subquery',cols:['Employee','Salary','Result'],rows:[['E-034','$58,400','Above dept avg'],['E-122','$54,100','Above dept avg'],['E-207','$62,700','Above dept avg']]},{title:'Task 5 - Window ranking',cols:['Customer','Order','Freight rank'],rows:[['C-104','O-9912','1'],['C-104','O-8841','2'],['C-088','O-9820','1']]},{title:'Task 6 - Revenue view',cols:['Customer','Orders','Total spend'],rows:[['C-104 Ã‚Â· A. Hassan','18','$28,420'],['C-088 Ã‚Â· M. Adel','15','$21,880'],['C-219 Ã‚Â· S. Samir','11','$18,406']]}];var editor=document.getElementById('sql-query-editor');var resultBody=document.getElementById('sql-result-table').querySelector('tbody');var rowCount=document.getElementById('sql-row-count');var searchInput=document.getElementById('sql-search');var currentIndex=0;var columns=[];var rows=[];function escape(html){return String(html===''?'':html).replace(/[&<>"']/g,function(c){return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];});}function headerHTML(){return '<tr>'+columns.map(function(c){return '<th data-column="'+c+'">'+escape(c)+'</th>';}).join('')+'</tr>';}function renderTable(){var term=(searchInput.value||'').toLowerCase();var filtered=rows.filter(function(row){return !term || row.join(' ').toLowerCase().indexOf(term)!==-1;});resultBody.innerHTML='';filtered.forEach(function(row){resultBody.innerHTML+='<tr>'+row.map(function(cell){return '<td>'+escape(cell)+'</td>';}).join('')+'</tr>';});rowCount.textContent=filtered.length+' of '+rows.length+' simulated rows';}function load(index){currentIndex=index;var q=queries[index];editor.value=q.sql;columns=q.cols;rows=q.rows.slice();document.getElementById('sql-result-table').querySelector('thead').innerHTML=headerHTML();renderTable();}document.getElementById('sql-run-query').addEventListener('click',function(){var q=queries[currentIndex];columns=q.cols;rows=q.rows.slice();document.getElementById('sql-result-table').querySelector('thead').innerHTML=headerHTML();renderTable();rowCount.textContent=rows.length+' simulated rows';});document.getElementById('sql-copy-query').addEventListener('click',function(){navigator.clipboard.writeText(queries[currentIndex].sql);});searchInput.addEventListener('input',renderTable);document.getElementById('sql-result-table').querySelectorAll('th').forEach(function(th){th.addEventListener('click',function(){var col=th.getAttribute('data-column');var idx=columns.indexOf(col);rows.sort(function(a,b){return a[idx].localeCompare(b[idx]);});renderTable();});});document.querySelectorAll('.sql-task-tab').forEach(function(b){b.addEventListener('click',function(){load(Number(b.getAttribute('data-index')));});});load(0);})();
+</script>
+</body>
+</html>
+
+

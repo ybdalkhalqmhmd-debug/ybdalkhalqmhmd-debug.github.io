@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="12" fill="#1C1E3A"/>
+  <rect x="20" y="20" width="360" height="260" rx="10" fill="#40263A" opacity="0.5" stroke="#F7E6C4" stroke-width="0.5"/>
+  <text x="40" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F7E6C4">SQL QUERY EDITOR</text>
+  <rect x="40" y="80" width="320" height="190" fill="#121327" rx="6"/>
+  <text x="50" y="105" font-family="Courier New, monospace" font-size="12" fill="#E89F6E">SELECT</text>
+  <text x="50" y="130" font-family="Courier New, monospace" font-size="12" fill="#F7E6C4">  SUM(Sales)</text>
+  <text x="50" y="155" font-family="Courier New, monospace" font-size="12" fill="#E89F6E">FROM</text>
+  <text x="50" y="180" font-family="Courier New, monospace" font-size="12" fill="#F7E6C4">  Orders;</text>
+</svg>

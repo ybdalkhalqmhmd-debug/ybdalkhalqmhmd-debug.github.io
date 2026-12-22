@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="12" fill="#1C1E3A"/>
+  <rect x="20" y="20" width="360" height="260" rx="10" fill="#40263A" opacity="0.5" stroke="#F7E6C4" stroke-width="0.5"/>
+  <text x="40" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F7E6C4">STUDENT PERFORMANCE</text>
+  <rect x="50" y="100" width="40" height="150" fill="#E89F6E"/>
+  <rect x="120" y="130" width="40" height="120" fill="#B85C4A"/>
+  <rect x="190" y="110" width="40" height="140" fill="#6D324F"/>
+  <rect x="260" y="150" width="40" height="100" fill="#40263A"/>
+</svg>

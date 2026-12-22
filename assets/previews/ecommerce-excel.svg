@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-labelledby="title desc">
+  <title id="title">E-Commerce Sales Orders Analysis</title>
+  <desc id="desc">Excel analysis preview showing 9,994 order lines and 11.13 million dollars in total sales.</desc>
+  <rect width="400" height="250" rx="14" fill="#1C1E3A"/>
+  <rect x="18" y="18" width="364" height="214" rx="10" fill="#40263A" stroke="#F7E6C4" stroke-opacity=".22"/>
+  <text x="34" y="48" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#F7E6C4">E-COMMERCE ORDERS</text>
+  <text x="34" y="76" font-family="Arial, sans-serif" font-size="11" fill="#E89F6E">9,994 ORDER LINES</text>
+  <text x="210" y="76" font-family="Arial, sans-serif" font-size="11" fill="#E89F6E">$11.13M SALES</text>
+  <rect x="34" y="101" width="42" height="76" rx="4" fill="#B85C4A"/>
+  <rect x="92" y="122" width="42" height="55" rx="4" fill="#E89F6E"/>
+  <rect x="150" y="92" width="42" height="85" rx="4" fill="#6D324F"/>
+  <rect x="208" y="112" width="42" height="65" rx="4" fill="#E89F6E"/>
+  <rect x="266" y="82" width="42" height="95" rx="4" fill="#B85C4A"/>
+  <line x1="28" y1="178" x2="342" y2="178" stroke="#F7E6C4" stroke-opacity=".35"/>
+  <text x="34" y="207" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#F7E6C4">$1,113 AVG SALE</text>
+  <text x="228" y="207" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#E89F6E">366 ≥ $5,000</text>
+</svg>

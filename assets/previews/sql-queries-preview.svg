@@ -1,0 +1,8 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#1C1E3A"/>
+  <rect x="50" y="50" width="700" height="400" rx="10" fill="#121327"/>
+  <text x="50" y="100" font-family="monospace" font-size="20" fill="#E89F6E">WITH cte AS (...)</text>
+  <text x="50" y="150" font-family="monospace" font-size="20" fill="#F7E6C4">SELECT * FROM table</text>
+  <text x="50" y="200" font-family="monospace" font-size="20" fill="#6D324F">JOIN other_table</text>
+  <text x="400" y="400" font-family="sans-serif" font-size="40" font-weight="bold" fill="#B85C4A" text-anchor="middle">6 TASK SETS</text>
+</svg>

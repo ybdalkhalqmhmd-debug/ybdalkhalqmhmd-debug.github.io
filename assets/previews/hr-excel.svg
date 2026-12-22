@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-labelledby="title desc">
+  <title id="title">Employees HR Data Analysis</title>
+  <desc id="desc">Excel HR analysis preview showing 689 anonymized employee records, nested formulas and lookups.</desc>
+  <rect width="400" height="250" rx="14" fill="#1C1E3A"/>
+  <rect x="18" y="18" width="364" height="214" rx="10" fill="#40263A" stroke="#F7E6C4" stroke-opacity=".22"/>
+  <text x="34" y="48" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#F7E6C4">EMPLOYEES HR ANALYSIS</text>
+  <text x="34" y="76" font-family="Arial, sans-serif" font-size="11" fill="#E89F6E">689 EMPLOYEE RECORDS</text>
+  <circle cx="62" cy="133" r="30" fill="#6D324F" stroke="#E89F6E" stroke-width="3"/>
+  <circle cx="153" cy="133" r="30" fill="#B85C4A" stroke="#E89F6E" stroke-width="3"/>
+  <circle cx="244" cy="133" r="30" fill="#6D324F" stroke="#E89F6E" stroke-width="3"/>
+  <circle cx="335" cy="133" r="30" fill="#B85C4A" stroke="#E89F6E" stroke-width="3"/>
+  <text x="43" y="137" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#F7E6C4">ELIGIBLE</text>
+  <text x="134" y="137" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#F7E6C4">OVERTIME</text>
+  <text x="225" y="137" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#F7E6C4">SALARY</text>
+  <text x="318" y="137" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#F7E6C4">ATTEND.</text>
+  <text x="34" y="201" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#F7E6C4">NESTED IF / AND / OR  ·  DATEDIF</text>
+  <text x="34" y="218" font-family="Arial, sans-serif" font-size="10" fill="#E89F6E">VLOOKUP  ·  INDEX / MATCH</text>
+</svg>

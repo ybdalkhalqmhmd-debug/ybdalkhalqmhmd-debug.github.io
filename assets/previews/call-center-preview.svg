@@ -1,0 +1,8 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#1C1E3A"/>
+  <rect x="50" y="50" width="700" height="400" rx="10" fill="#281D36" stroke="#B85C4A" stroke-width="2"/>
+  <rect x="70" y="70" width="660" height="50" fill="#40263A"/>
+  <rect x="70" y="130" width="150" height="300" fill="#E89F6E" opacity="0.8"/>
+  <rect x="250" y="130" width="150" height="200" fill="#B85C4A" opacity="0.8"/>
+  <text x="400" y="420" font-family="monospace" font-size="30" fill="#F7E6C4" text-anchor="middle">1,000 CALLS | 5 REPS | $96,623 SALES</text>
+</svg>

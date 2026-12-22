@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="12" fill="#1C1E3A"/>
+  <rect x="20" y="20" width="360" height="260" rx="10" fill="#40263A" opacity="0.5" stroke="#F7E6C4" stroke-width="0.5"/>
+  <text x="40" y="55" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F7E6C4">SUPPLY CHAIN INSIGHTS</text>
+  <rect x="40" y="80" width="320" height="60" rx="8" fill="#B85C4A" opacity="0.2"/>
+  <text x="55" y="105" font-family="Arial, sans-serif" font-size="10" fill="#E89F6E" font-weight="bold">TOTAL REVENUE</text>
+  <text x="55" y="125" font-family="Arial, sans-serif" font-size="20" fill="#F7E6C4">$4,200,000</text>
+  <polyline points="40,240 100,180 180,220 260,160 360,200" fill="none" stroke="#E89F6E" stroke-width="3"/>
+  <circle cx="40" cy="240" r="4" fill="#F7E6C4"/>
+  <circle cx="100" cy="180" r="4" fill="#F7E6C4"/>
+  <circle cx="180" cy="220" r="4" fill="#F7E6C4"/>
+  <circle cx="260" cy="160" r="4" fill="#F7E6C4"/>
+  <circle cx="360" cy="200" r="4" fill="#F7E6C4"/>
+</svg>

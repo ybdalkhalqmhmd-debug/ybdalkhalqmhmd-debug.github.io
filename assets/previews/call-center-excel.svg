@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-labelledby="title desc">
+  <title id="title">Call Center Performance Analysis</title>
+  <desc id="desc">Excel dashboard preview showing 1,000 calls, five representatives and call center revenue metrics.</desc>
+  <rect width="400" height="250" rx="14" fill="#1C1E3A"/>
+  <rect x="18" y="18" width="364" height="214" rx="10" fill="#40263A" stroke="#F7E6C4" stroke-opacity=".22"/>
+  <text x="34" y="48" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#F7E6C4">CALL CENTER ANALYSIS</text>
+  <text x="34" y="76" font-family="Arial, sans-serif" font-size="11" fill="#E89F6E">1,000 CALLS</text>
+  <text x="145" y="76" font-family="Arial, sans-serif" font-size="11" fill="#E89F6E">5 REPS</text>
+  <text x="245" y="76" font-family="Arial, sans-serif" font-size="11" fill="#E89F6E">$96,623</text>
+  <rect x="34" y="100" width="332" height="15" rx="5" fill="#6D324F"/>
+  <rect x="34" y="100" width="286" height="15" rx="5" fill="#E89F6E"/>
+  <text x="34" y="137" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#F7E6C4">R03  $20,872</text>
+  <rect x="34" y="151" width="332" height="15" rx="5" fill="#6D324F"/>
+  <rect x="34" y="151" width="248" height="15" rx="5" fill="#B85C4A"/>
+  <text x="34" y="188" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#F7E6C4">SAT  $16,048</text>
+  <text x="34" y="215" font-family="Arial, sans-serif" font-size="10" fill="#E89F6E">5 PIVOT TABLES  ·  BUSINESS SUMMARY</text>
+</svg>
